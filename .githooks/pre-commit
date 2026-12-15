@@ -1,0 +1,13 @@
+#!/usr/bin/env sh
+set -eu
+
+REPO_ROOT="$(git rev-parse --show-toplevel)"
+cd "$REPO_ROOT"
+
+echo "Running Kotlin style check (./gradlew spotlessCheck)..."
+if ! ./gradlew spotlessCheck; then
+  echo ""
+  echo "ERROR: Kotlin formatting check failed."
+  echo "Run './gradlew spotlessApply' to auto-format your code, stage the changes, and commit again."
+  exit 1
+fi

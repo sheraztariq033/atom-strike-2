@@ -1,0 +1,684 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 10,
+    "identityHash": "4c93693f9f3de1349492d22ac361df69",
+    "entities": [
+      {
+        "tableName": "high_scores",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `score` INTEGER NOT NULL, `waveReached` INTEGER NOT NULL, `kills` INTEGER NOT NULL, `bossesDefeated` INTEGER NOT NULL, `difficultyName` TEXT NOT NULL, `skinName` TEXT NOT NULL, `mapName` TEXT NOT NULL, `timestampMs` INTEGER NOT NULL)",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "score",
+            "columnName": "score",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "waveReached",
+            "columnName": "waveReached",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "kills",
+            "columnName": "kills",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "bossesDefeated",
+            "columnName": "bossesDefeated",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "difficultyName",
+            "columnName": "difficultyName",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "skinName",
+            "columnName": "skinName",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "mapName",
+            "columnName": "mapName",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "timestampMs",
+            "columnName": "timestampMs",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        }
+      },
+      {
+        "tableName": "career_profile",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER NOT NULL, `totalKills` INTEGER NOT NULL, `totalBossesDefeated` INTEGER NOT NULL, `highestWave` INTEGER NOT NULL, `highestScore` INTEGER NOT NULL, `totalRuns` INTEGER NOT NULL, `selectedSkinName` TEXT NOT NULL, `selectedDifficultyName` TEXT NOT NULL, `selectedMapName` TEXT NOT NULL, `sfxEnabled` INTEGER NOT NULL, `hapticsEnabled` INTEGER NOT NULL, `reducedMotionEnabled` INTEGER NOT NULL, `dailyBountyEpochDay` INTEGER NOT NULL, `dailyBountyProgress` INTEGER NOT NULL, `dailyBountyClaimed` INTEGER NOT NULL, `loginStreakDays` INTEGER NOT NULL, `sfxVolume` REAL NOT NULL, `reducedFlashAndShake` INTEGER NOT NULL, `tutorialCompleted` INTEGER NOT NULL, `alloyBalance` INTEGER NOT NULL, `selectedShipName` TEXT NOT NULL, `unlockedShipNames` TEXT NOT NULL, `hullUpgradeRank` INTEGER NOT NULL, `shieldUpgradeRank` INTEGER NOT NULL, `fireRateUpgradeRank` INTEGER NOT NULL, `turretUpgradeRank` INTEGER NOT NULL, `warheadUpgradeRank` INTEGER NOT NULL, `reactorUpgradeRank` INTEGER NOT NULL, `commandCredits` INTEGER NOT NULL, `currentStreak` INTEGER NOT NULL, `bestStreak` INTEGER NOT NULL, `lastStreakEpochDay` INTEGER NOT NULL, `lastStreakRewardClaimedEpochDay` INTEGER NOT NULL, `completedContractsTotal` INTEGER NOT NULL, `completedDailyOpsTotal` INTEGER NOT NULL, `unlockedBadges` TEXT NOT NULL, PRIMARY KEY(`id`))",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "totalKills",
+            "columnName": "totalKills",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "totalBossesDefeated",
+            "columnName": "totalBossesDefeated",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "highestWave",
+            "columnName": "highestWave",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "highestScore",
+            "columnName": "highestScore",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "totalRuns",
+            "columnName": "totalRuns",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "selectedSkinName",
+            "columnName": "selectedSkinName",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "selectedDifficultyName",
+            "columnName": "selectedDifficultyName",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "selectedMapName",
+            "columnName": "selectedMapName",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "sfxEnabled",
+            "columnName": "sfxEnabled",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "hapticsEnabled",
+            "columnName": "hapticsEnabled",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "reducedMotionEnabled",
+            "columnName": "reducedMotionEnabled",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "dailyBountyEpochDay",
+            "columnName": "dailyBountyEpochDay",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "dailyBountyProgress",
+            "columnName": "dailyBountyProgress",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "dailyBountyClaimed",
+            "columnName": "dailyBountyClaimed",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "loginStreakDays",
+            "columnName": "loginStreakDays",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "sfxVolume",
+            "columnName": "sfxVolume",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "reducedFlashAndShake",
+            "columnName": "reducedFlashAndShake",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "tutorialCompleted",
+            "columnName": "tutorialCompleted",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "alloyBalance",
+            "columnName": "alloyBalance",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "selectedShipName",
+            "columnName": "selectedShipName",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "unlockedShipNames",
+            "columnName": "unlockedShipNames",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "hullUpgradeRank",
+            "columnName": "hullUpgradeRank",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "shieldUpgradeRank",
+            "columnName": "shieldUpgradeRank",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "fireRateUpgradeRank",
+            "columnName": "fireRateUpgradeRank",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "turretUpgradeRank",
+            "columnName": "turretUpgradeRank",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "warheadUpgradeRank",
+            "columnName": "warheadUpgradeRank",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "reactorUpgradeRank",
+            "columnName": "reactorUpgradeRank",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "commandCredits",
+            "columnName": "commandCredits",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "currentStreak",
+            "columnName": "currentStreak",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "bestStreak",
+            "columnName": "bestStreak",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "lastStreakEpochDay",
+            "columnName": "lastStreakEpochDay",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "lastStreakRewardClaimedEpochDay",
+            "columnName": "lastStreakRewardClaimedEpochDay",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "completedContractsTotal",
+            "columnName": "completedContractsTotal",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "completedDailyOpsTotal",
+            "columnName": "completedDailyOpsTotal",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "unlockedBadges",
+            "columnName": "unlockedBadges",
+            "affinity": "TEXT",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        }
+      },
+      {
+        "tableName": "saved_run_checkpoint",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER NOT NULL, `mapName` TEXT NOT NULL, `skinName` TEXT NOT NULL, `difficultyName` TEXT NOT NULL, `warheadModeName` TEXT NOT NULL, `wave` INTEGER NOT NULL, `score` INTEGER NOT NULL, `kills` INTEGER NOT NULL, `bossesDefeated` INTEGER NOT NULL, `hull` REAL NOT NULL, `maxHull` REAL NOT NULL, `shield` REAL NOT NULL, `maxShield` REAL NOT NULL, `empCharge` REAL NOT NULL, `laserCharge` REAL NOT NULL, `nukeCharge` REAL NOT NULL, `upgradeStacksEncoded` TEXT NOT NULL, `activePhaseName` TEXT NOT NULL, `pendingUpgradeChoicesEncoded` TEXT NOT NULL, `savedAtMs` INTEGER NOT NULL, PRIMARY KEY(`id`))",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "mapName",
+            "columnName": "mapName",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "skinName",
+            "columnName": "skinName",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "difficultyName",
+            "columnName": "difficultyName",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "warheadModeName",
+            "columnName": "warheadModeName",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "wave",
+            "columnName": "wave",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "score",
+            "columnName": "score",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "kills",
+            "columnName": "kills",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "bossesDefeated",
+            "columnName": "bossesDefeated",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "hull",
+            "columnName": "hull",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "maxHull",
+            "columnName": "maxHull",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "shield",
+            "columnName": "shield",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "maxShield",
+            "columnName": "maxShield",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "empCharge",
+            "columnName": "empCharge",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "laserCharge",
+            "columnName": "laserCharge",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "nukeCharge",
+            "columnName": "nukeCharge",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "upgradeStacksEncoded",
+            "columnName": "upgradeStacksEncoded",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "activePhaseName",
+            "columnName": "activePhaseName",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "pendingUpgradeChoicesEncoded",
+            "columnName": "pendingUpgradeChoicesEncoded",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "savedAtMs",
+            "columnName": "savedAtMs",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        }
+      },
+      {
+        "tableName": "daily_contracts",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `epochDay` INTEGER NOT NULL, `slotIndex` INTEGER NOT NULL, `templateId` TEXT NOT NULL, `title` TEXT NOT NULL, `metricType` TEXT NOT NULL, `targetMapName` TEXT, `targetValue` INTEGER NOT NULL, `progress` INTEGER NOT NULL, `rewardCredits` INTEGER NOT NULL, `isClaimed` INTEGER NOT NULL, PRIMARY KEY(`id`))",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "epochDay",
+            "columnName": "epochDay",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "slotIndex",
+            "columnName": "slotIndex",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "templateId",
+            "columnName": "templateId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "title",
+            "columnName": "title",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "metricType",
+            "columnName": "metricType",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "targetMapName",
+            "columnName": "targetMapName",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "targetValue",
+            "columnName": "targetValue",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "progress",
+            "columnName": "progress",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "rewardCredits",
+            "columnName": "rewardCredits",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "isClaimed",
+            "columnName": "isClaimed",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        }
+      },
+      {
+        "tableName": "daily_operations",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`epochDay` INTEGER NOT NULL, `codeName` TEXT NOT NULL, `seed` INTEGER NOT NULL, `seedDisplayCode` TEXT NOT NULL, `mapName` TEXT NOT NULL, `difficultyName` TEXT NOT NULL, `modifierId` TEXT NOT NULL, `modifierLabel` TEXT NOT NULL, `scoreBonusPercent` INTEGER NOT NULL, `rewardCredits` INTEGER NOT NULL, `bestScore` INTEGER NOT NULL, `bestWave` INTEGER NOT NULL, `attempts` INTEGER NOT NULL, `isCompleted` INTEGER NOT NULL, `completionRewardClaimed` INTEGER NOT NULL, PRIMARY KEY(`epochDay`))",
+        "fields": [
+          {
+            "fieldPath": "epochDay",
+            "columnName": "epochDay",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "codeName",
+            "columnName": "codeName",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "seed",
+            "columnName": "seed",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "seedDisplayCode",
+            "columnName": "seedDisplayCode",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "mapName",
+            "columnName": "mapName",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "difficultyName",
+            "columnName": "difficultyName",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "modifierId",
+            "columnName": "modifierId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "modifierLabel",
+            "columnName": "modifierLabel",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "scoreBonusPercent",
+            "columnName": "scoreBonusPercent",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "rewardCredits",
+            "columnName": "rewardCredits",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "bestScore",
+            "columnName": "bestScore",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "bestWave",
+            "columnName": "bestWave",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "attempts",
+            "columnName": "attempts",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "isCompleted",
+            "columnName": "isCompleted",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "completionRewardClaimed",
+            "columnName": "completionRewardClaimed",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "epochDay"
+          ]
+        }
+      },
+      {
+        "tableName": "monetization_cache",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER NOT NULL, `uid` TEXT NOT NULL, `pilotDisplayName` TEXT NOT NULL, `isSignedIn` INTEGER NOT NULL, `atomCores` INTEGER NOT NULL, `removeAdsOwned` INTEGER NOT NULL, `ownedSkinsCsv` TEXT NOT NULL, `bonusDraftRerolls` INTEGER NOT NULL, `lastSyncedEpochMs` INTEGER NOT NULL, PRIMARY KEY(`id`))",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "uid",
+            "columnName": "uid",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "pilotDisplayName",
+            "columnName": "pilotDisplayName",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "isSignedIn",
+            "columnName": "isSignedIn",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "atomCores",
+            "columnName": "atomCores",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "removeAdsOwned",
+            "columnName": "removeAdsOwned",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "ownedSkinsCsv",
+            "columnName": "ownedSkinsCsv",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "bonusDraftRerolls",
+            "columnName": "bonusDraftRerolls",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "lastSyncedEpochMs",
+            "columnName": "lastSyncedEpochMs",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        }
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '4c93693f9f3de1349492d22ac361df69')"
+    ]
+  }
+}

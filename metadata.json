@@ -1,0 +1,6 @@
+{
+  "name": "Atom Strike",
+  "description": "Landscape 3D nuclear silo defense shooter with PBR canyon visuals, escalating robotic waves, Colossus bosses, meteor storms, tactical superweapons, and local high scores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

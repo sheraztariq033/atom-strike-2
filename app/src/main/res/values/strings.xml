@@ -1,0 +1,242 @@
+<resources>
+    <string name="app_name">Atom Strike</string>
+    <string name="play_now">PLAY NOW</string>
+    <string name="armory">HANGAR</string>
+    <string name="leaderboard">LEADERBOARD</string>
+    <string name="difficulty_label">COMBAT PROTOCOL</string>
+    <string name="wave_format">WAVE %1$d</string>
+    <string name="combo_format">x%1$d COMBO</string>
+    <string name="hull_label">SILO HULL</string>
+    <string name="shield_label">AEGIS SHIELD</string>
+    <string name="pause_title">COMMAND PAUSED</string>
+    <string name="resume">RESUME</string>
+    <string name="restart">REDEPLOY</string>
+    <string name="return_command">COMMAND MENU</string>
+    <string name="upgrade_draft_title">SILO UPGRADE PROTOCOL</string>
+    <string name="upgrade_draft_subtitle">Select one ordnance module before the next wave arrives</string>
+    <string name="wave_cleared_draft_header">WAVE %1$d CLEARED • %2$s</string>
+    <string name="upgrade_tier_format">TIER %1$d / %2$d</string>
+    <string name="upgrade_overclock_tier_format">OC +%1$d</string>
+    <string name="upgrade_install_action">INSTALL →</string>
+    <string name="overclock_draft_title">OVERCLOCK DRAFT</string>
+    <string name="overclock_draft_subtitle">Standard modules maxed. Install repeatable Overclock tiers for endless escalation.</string>
+    <string name="next_wave_mutators_label">NEXT WAVE MUTATORS</string>
+    <string name="installed_modules_label">INSTALLED MODULES</string>
+    <string name="no_modules_installed">NO MODULES INSTALLED</string>
+    <string name="draft_reroll_format">REROLL (%1$d LEFT)</string>
+    <string name="draft_skip_label" formatted="false">SKIP (+15% SHIELD)</string>
+    <string name="upgrade_short_salvo">SALVO</string>
+    <string name="upgrade_short_blast">BLAST</string>
+    <string name="upgrade_short_payload">PAYLOAD</string>
+    <string name="upgrade_short_reload">RELOAD</string>
+    <string name="upgrade_short_cluster">CLUSTER</string>
+    <string name="upgrade_short_ciws">CIWS</string>
+    <string name="upgrade_short_aegis">AEGIS</string>
+    <string name="upgrade_short_repair">REPAIR</string>
+    <string name="upgrade_short_pods">PODS</string>
+    <string name="upgrade_short_reactor">REACTOR</string>
+    <string name="upgrade_short_oc_yield">OC YIELD</string>
+    <string name="upgrade_short_oc_aegis">OC AEGIS</string>
+    <string name="upgrade_short_oc_fusion">OC FUSION</string>
+    <string name="upgrade_short_oc_ciws">OC CIWS</string>
+    <string name="meteor_warning">METEOR STORM DETECTED</string>
+    <string name="orbital_laser_hint">TAP, USE KEYS, OR ENABLE AUTO-SWEEP TO GUIDE ORBITAL BEAM</string>
+    <string name="orbital_auto_sweep_on">AUTO-SWEEP: ON</string>
+    <string name="orbital_auto_sweep_off">AUTO-SWEEP: OFF</string>
+    <string name="battlefield_content_description">Battlefield tactical targeting area</string>
+    <string name="action_cycle_next_target">Cycle next target</string>
+    <string name="action_cycle_previous_target">Cycle previous target</string>
+    <string name="action_fire_salvo">Fire salvo</string>
+    <string name="action_redirect_orbital_beam">Redirect orbital beam</string>
+    <string name="wave1_aim_hint">TAP OR DRAG BATTLEFIELD TO LAUNCH</string>
+    <string name="warhead_role_thermobaric">HE • Wide blast for swarms</string>
+    <string name="warhead_role_cryo">CRYO • Slows advancing walkers</string>
+    <string name="warhead_role_rail">RAIL • Pierces armored hulls</string>
+    <string name="superweapon_ready">READY</string>
+    <string name="superweapon_live">LIVE</string>
+    <string name="superweapon_percent_format">%1$d%%</string>
+    <string name="superweapon_charging_callout">%1$s CHARGING • %2$d%%</string>
+    <string name="mission_failed">SILO COMPROMISED</string>
+    <string name="new_high_score">NEW RECORD</string>
+    <string name="local_leaderboard_title">LOCAL LEADERBOARD</string>
+    <string name="filter_all">ALL</string>
+    <string name="leaderboard_record_summary">Wave %1$d · %2$s · %3$s</string>
+    <string name="no_scores_title">NO MISSION RECORDS YET</string>
+    <string name="no_scores_subtitle">Deploy into any combat sector and defend the silo to record your first tactical score.</string>
+    <string name="no_scores_filtered_title">NO %1$s RECORDS YET</string>
+    <string name="no_scores_filtered_subtitle">Complete a run on %1$s or clear the filter to view all saved scores.</string>
+    <string name="clear_filter">CLEAR FILTER</string>
+    <string name="armory_title">HANGAR</string>
+    <string name="armory_subtitle">Unlock defense ships and permanent upgrades</string>
+    <string name="hangar_tab_ships">SHIPS</string>
+    <string name="hangar_tab_upgrades">UPGRADES</string>
+    <string name="paint_finish_label">PAINT FINISH</string>
+    <string name="equip_ship">EQUIP SHIP</string>
+    <string name="deploy_ship">DEPLOY SHIP</string>
+    <string name="maxed_label">MAXED</string>
+    <string name="equipped">EQUIPPED</string>
+    <string name="equip">EQUIP</string>
+    <string name="equip_now">EQUIP NOW</string>
+    <string name="locked">LOCKED</string>
+    <string name="close">CLOSE</string>
+    <string name="sfx_label">SFX Audio</string>
+    <string name="sfx_short">SFX</string>
+    <string name="sfx_volume_label">SFX Volume</string>
+    <string name="haptics_label">Haptic Blast</string>
+    <string name="new_run">NEW RUN</string>
+    <string name="resume_wave_format">RESUME WAVE %1$d</string>
+    <string name="overwrite_checkpoint_title">OVERWRITE SAVED RUN?</string>
+    <string name="overwrite_checkpoint_body">Wave %1$d on %2$s (%3$s pts) will be erased and replaced with a fresh Wave 1 deployment.</string>
+    <string name="overwrite_checkpoint_confirm">START NEW RUN</string>
+    <string name="cancel">CANCEL</string>
+    <string name="haptics_short">HAPTICS</string>
+    <string name="toggle_pill_format">%1$s %2$s</string>
+    <string name="onboarding_step_format">STEP %1$d OF %2$d</string>
+    <string name="onboarding_skip">SKIP</string>
+    <string name="replay_training">REPLAY TRAINING</string>
+    <string name="reduced_flash_shake_label">Reduce Flash &amp; Shake</string>
+    <string name="a11y_state_on">On</string>
+    <string name="a11y_state_off">Off</string>
+    <string name="a11y_action_change_battle_map">Change battle map</string>
+    <string name="a11y_action_install_upgrade">Install %1$s</string>
+    <string name="a11y_action_activate_superweapon">Activate %1$s</string>
+    <string name="a11y_superweapon_ready">Ready</string>
+    <string name="a11y_superweapon_active">Active</string>
+    <string name="a11y_superweapon_charging_format">Charging %1$d%%</string>
+    <string name="a11y_overdrive_energy">Overdrive energy</string>
+    <string name="a11y_overdrive_charge">Overdrive charge</string>
+    <string name="a11y_reload_progress">Reload progress</string>
+    <string name="a11y_unlock_progress">%1$s unlock progress</string>
+    <string name="a11y_percent_format">%1$d%%</string>
+    <string name="reduced_motion_label">Reduced Motion</string>
+    <string name="reduced_motion_subtitle">Disables flashes, camera shake, and pulses</string>
+    <string name="reduced_motion_system_active">Enabled by system Remove animations setting</string>
+    <string name="state_on">On</string>
+    <string name="state_off">Off</string>
+    <string name="modal_pane_maps">Cities and combat zones</string>
+    <string name="modal_pane_armory">Silo armory</string>
+    <string name="modal_pane_codex">Tactical field intel</string>
+    <string name="modal_pane_leaderboard">Local leaderboard</string>
+    <string name="modal_pane_pause">Command paused</string>
+    <string name="modal_pane_upgrade_draft">Silo upgrade protocol</string>
+    <string name="modal_pane_game_over">Mission debrief</string>
+    <string name="pause_confirm_redeploy_title">REDEPLOY MISSION?</string>
+    <string name="pause_confirm_redeploy_subtitle">Current wave progress will reset to Wave 1.</string>
+    <string name="pause_confirm_redeploy_action">CONFIRM REDEPLOY</string>
+    <string name="pause_confirm_menu_title">EXIT TO COMMAND MENU?</string>
+    <string name="pause_confirm_menu_subtitle">Current run will end and return to Command Menu.</string>
+    <string name="pause_confirm_menu_action">CONFIRM EXIT</string>
+    <string name="pause_confirm_wave_label">WAVE</string>
+    <string name="pause_confirm_score_label">SCORE</string>
+    <string name="pause_confirm_kills_label">KILLS</string>
+    <string name="pause_confirm_save_notice">Earned kills, wave record, and score will be saved to your career profile.</string>
+
+    <!-- Daily Ops, Daily Bounty & Career Milestones -->
+    <string name="daily_ops">DAILY OPS</string>
+    <string name="daily_ops_close">Close Daily Ops</string>
+    <string name="daily_ops_launch">LAUNCH DAILY OP</string>
+    <string name="daily_ops_claim">CLAIM</string>
+    <string name="daily_ops_claimed">CLAIMED</string>
+
+    <!-- Live Supply Shop & Rewarded Ads -->
+    <string name="shop">SHOP</string>
+    <string name="shop_title">LIVE SUPPLY SHOP</string>
+    <string name="shop_sign_in_sync">SIGN IN / SYNC</string>
+    <string name="shop_server_verified">SERVER VERIFIED</string>
+    <string name="draft_rewarded_reroll">WATCH AD · +1 REROLL</string>
+    <string name="draft_instant_reroll">INSTANT REROLL (AD-FREE)</string>
+    <string name="gameover_second_wind">SECOND WIND REVIVE</string>
+    <string name="gameover_double_cores">2X ATOM CORES</string>
+    <string name="gameover_cores_doubled">2X CORES CLAIMED</string>
+    <string name="daily_bounty_prefix">DAILY BOUNTY:</string>
+    <string name="daily_bounty_claim">CLAIM</string>
+    <string name="daily_bounty_claimed">CLAIMED</string>
+    <string name="daily_bounty_streak_format">DAY %1$d STREAK</string>
+    <string name="leaderboard_tab_scores">TOP SCORES</string>
+    <string name="leaderboard_tab_milestones">MILESTONES</string>
+    <string name="milestones_unlocked_format">%1$d / %2$d UNLOCKED</string>
+    <string name="milestones_max_tier">MAX TIER REACHED</string>
+
+    <!-- Title Overlay -->
+    <string name="telemetry_best">BEST</string>
+    <string name="telemetry_wave">WAVE</string>
+    <string name="telemetry_kills">KILLS</string>
+    <string name="theater_preview_cd">%1$s theater preview</string>
+    <string name="zone_badge_city">3D CITY</string>
+    <string name="zone_badge_wild">WILD</string>
+    <string name="change_action">CHANGE ▸</string>
+    <string name="score_multiplier_format">%1$sx SCORE</string>
+    <string name="intel">INTEL</string>
+
+    <!-- Debrief Overlay -->
+    <string name="debrief_subtitle_format">%1$s · %2$s · %3$sx Score</string>
+    <string name="debrief_artwork_cd">%1$s debrief artwork</string>
+    <string name="metric_final_score">FINAL SCORE</string>
+    <string name="metric_bosses">BOSSES</string>
+    <string name="metric_peak_combo">PEAK COMBO</string>
+    <string name="installed_build_label">INSTALLED BUILD</string>
+    <string name="no_ordnance_modules_yet">No ordnance modules installed yet</string>
+    <string name="skin_milestones_label">SKIN MILESTONES</string>
+    <string name="skin_unlocked_label">SKIN UNLOCKED</string>
+    <string name="skins_unlocked_label">SKINS UNLOCKED</string>
+    <string name="open_armory_action">OPEN ARMORY ▸</string>
+    <string name="all_skins_unlocked">All Silo armor finishes unlocked</string>
+    <string name="defeated_by_label">DEFEATED BY</string>
+    <string name="default_defeat_source">Hostile Forces</string>
+    <string name="default_tactical_tip">Reinforce shields with Aegis Capacitor and clear high-priority threats early.</string>
+    <string name="enemy_portrait_cd">%1$s portrait</string>
+
+    <!-- Maps & Codex Overlays -->
+    <string name="maps_title">CITIES &amp; ZONES</string>
+    <string name="maps_subtitle_portrait_format">%1$d 3D Cities • %2$d Wilds</string>
+    <string name="maps_subtitle_format">%1$d 3D Cities • %2$d Wilds — live 3D preview on right</string>
+    <string name="maps_filter_all_format">ALL (%1$d)</string>
+    <string name="maps_filter_cities_format">CITIES (%1$d)</string>
+    <string name="maps_filter_wilds_format">WILDS (%1$d)</string>
+    <string name="map_preview_cd">%1$s battlefield preview</string>
+    <string name="selected_badge">SELECTED</string>
+    <string name="deploy_to_format">DEPLOY TO %1$s</string>
+
+    <string name="codex_title">TACTICAL FIELD INTEL</string>
+    <string name="codex_tab_hostiles_format">HOSTILES (%1$d)</string>
+    <string name="codex_tab_arsenal_format">ARSENAL (%1$d)</string>
+    <string name="codex_unit_portrait_cd">%1$s tactical dossier render</string>
+    <string name="codex_arsenal_art_cd">%1$s blueprint artwork</string>
+    <string name="unit_role_boss">BOSS TITAN</string>
+    <string name="unit_role_aerial">AERIAL DRONE</string>
+    <string name="unit_role_ground">GROUND MECH</string>
+    <string name="stat_hp">HP</string>
+    <string name="stat_spd">SPD</string>
+    <string name="stat_dmg">DMG</string>
+    <string name="stat_bounty">BOUNTY</string>
+
+    <string name="arsenal_warheads_title">Tri-Warhead Silo Rack</string>
+    <string name="arsenal_warheads_badge">PRIMARY ORDNANCE</string>
+    <string name="arsenal_warheads_summary" formatted="false">Switch live mid-battle between Thermobaric HE (wide blast), Cryo-Shatter (freezes targets for +55% shatter crits), and high-velocity Rail-Lance (2.15x precision armor pierce).</string>
+    <string name="arsenal_warheads_stats" formatted="false">SYNERGY: CRYO FREEZE -> RAIL/HE SHATTER = +55% CRIT</string>
+
+    <string name="arsenal_emp_title">EMP Shockwave Dome</string>
+    <string name="arsenal_emp_badge">SUPERWEAPON • 100 CHARGE</string>
+    <string name="arsenal_emp_summary" formatted="false">Discharges a battlefield-wide electromagnetic wave from the silo bunker, erasing all enemy projectiles, restoring 35% geodesic shield, and freezing/stunning every hostile.</string>
+    <string name="arsenal_emp_stats" formatted="false">STUN: 5.8s STANDARD / 3.4s BOSS • +35% SHIELD RESTORE</string>
+
+    <string name="arsenal_orbital_title">Orbital Plasma Beam</string>
+    <string name="arsenal_orbital_badge">SUPERWEAPON • 140 CHARGE</string>
+    <string name="arsenal_orbital_summary">Links your tactical touch visor to an orbital defense satellite. Drag your finger anywhere across the 3D terrain for 4.8 seconds to slice through armored columns and bosses.</string>
+    <string name="arsenal_orbital_stats">DURATION: 4.8s DRAG-GUIDED • VAPORIZES AIR &amp; GROUND</string>
+
+    <string name="arsenal_nuke_title">Atom Strike ICBM</string>
+    <string name="arsenal_nuke_badge">SUPERWEAPON • 220 CHARGE</string>
+    <string name="arsenal_nuke_summary">Launches a high-arc strategic nuclear warhead that detonates in cinematic slow-motion, obliterating meteors, triggering every fuel depot, and dealing 640 area damage.</string>
+    <string name="arsenal_nuke_stats">DAMAGE: 640 MASSIVE AOE • CLEARS METEOR STORMS</string>
+
+    <!-- Plurals -->
+    <plurals name="kills_count">
+        <item quantity="one">%1$s Kill</item>
+        <item quantity="other">%1$s Kills</item>
+    </plurals>
+    <plurals name="bosses_count">
+        <item quantity="one">%1$s Boss</item>
+        <item quantity="other">%1$s Bosses</item>
+    </plurals>
+</resources>
